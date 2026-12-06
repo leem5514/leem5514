@@ -1,10 +1,11 @@
-## 결점을 보완하는 개발자 LEE MYEONG GYU 입니다
-안녕하세요. 개발을 진행함에 있어서 저의 결점을 찾고 이를 보완하기 위해 노력하고 있습니다. 저만의 성장 라이브러리를 발전시키며 나아가 한명의 개발자로 성장하고 싶습니다.
+## 다양한 경험을 바탕으로 나아가는 엔지니어 이명규입니다
+백엔드 서비스를 만들고, 그 서비스를 클라우드 위에 올려 직접 운영해 보며 성장하고 있습니다.
+</br></br>
+ 🎯 **직접 만든 서비스를 직접 배포하고 운영합니다.**</br>
+ 🔍 **설정했다는 것보다 실제로 동작하는지**를 확인합니다. 배포 중 요청 손실, 경보 도착, 장애 복구, 보안 통제를 실험으로 만들어 수치로 검증합니다.</br>
+ 🤝 **다양한 엔드 투 엔드 팀 프로젝트를 통해** 협업 규칙을 맞추고 함께 성장해 왔습니다.
 </br>
- 🎯 JAVA 기반 **백엔드 중심**으로 공부 · 개발하고 있습니다.</br>
- 🤝 **팀 프로젝트**를 통해 협업 규칙을 맞추고 함께 성장합니다. 
- </br>
- 
+
 ## 🗂️ Projects
 
 | 프로젝트명 | 설명 | 기간 | Repository |
@@ -15,6 +16,15 @@
 | 🏢 POT (Client)  | HR / 사내 웹 기반 그룹웨어 client  | 2024.09 ~ 2024.11 | [POT_FE](https://github.com/leem5514/POT_FE) |
 | 🧩 NoExit (Server) | 방탈출게임 통합 플랫폼 server | 2024.07 ~ 2024.09 | [NoExit_BE](https://github.com/leem5514/NoExit_BE) |
 | 🧩 NoExit (Client) | 방탈출게임 통합 플랫폼 client | 2024.07 ~ 2024.09 | [NoExit_FE](https://github.com/leem5514/NoExit_FE) |
+</br>
+
+
+## 🛠️ Side Projects
+
+| 프로젝트명 | 설명 | 기간 | Repository |
+|:--:|:--|:--:|:--|
+| ☁️ OrderPage Infra | 앞 프로젝트에서 확인하지 못한 것들, 배포 중 요청이 끊기는지, 경보가 실제로 오는지, 보안 설정이 정말 막는지를 실험 17건으로 확인한 인프라 프로젝트 | 2026.11 ~ 2026.12 | [Infra](https://github.com/leem5514/OrderPage_Infra_DevOps) · [BE](https://github.com/leem5514/OrderPage_BE_DevOps) · [FE](https://github.com/leem5514/OrderPage_FE_DevOps) |
+| 🧩 NoExit AI 리뉴얼 | 첫 팀 프로젝트를 AI 코딩 에이전트와 다시 다듬는 리뉴얼. 응답에 비밀번호 해시가 노출되던 문제를 고치고, 업주 기능을 추가하고, 테스트와 시크릿 검사를 자동화하는 중 | 2026.11 ~ 진행 중 | [NoExit_BE-renewal](https://github.com/leem5514/NoExit_BE-renewal) |
 </br>
 
 
@@ -43,6 +53,10 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 
 ### Monitoring / Test
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
