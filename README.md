@@ -24,7 +24,7 @@
 | 프로젝트명 | 설명 | 기간 | Repository |
 |:--:|:--|:--:|:--|
 | ☁️ OrderPage Infra | 앞 프로젝트에서 확인하지 못한 것들, 배포 중 요청이 끊기는지, 경보가 실제로 오는지, 보안 설정이 정말 막는지를 실험 17건으로 확인한 인프라 프로젝트 | 2026.11 ~ 2026.12 | [Infra](https://github.com/leem5514/OrderPage_Infra_DevOps) · [BE](https://github.com/leem5514/OrderPage_BE_DevOps) · [FE](https://github.com/leem5514/OrderPage_FE_DevOps) |
-| 🧩 NoExit AI 리뉴얼 | 첫 팀 프로젝트를 AI 코딩 에이전트의 사용성 향상을 위한 사이드 AI 프로젝트 | 2026.11 ~ 진행 중 | [NoExit_BE-renewal](https://github.com/leem5514/NoExit_BE-renewal) |
+| 🧩 NoExit AI 리뉴얼 | 팀 프로젝트를 AI 코딩 에이전트의 사용성 향상을 위한 사이드 AI 프로젝트 | 2026.11 ~ 진행 중 | [NoExit_BE-renewal](https://github.com/leem5514/NoExit_BE-renewal) |
 </br>
 
 
